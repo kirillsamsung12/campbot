@@ -1,0 +1,40 @@
+{"query": "день заезда, младший отряд, 10 детей, в зале", "expected_block": "tactile"}
+{"query": "первый день смены, младший отряд, после обеда, тактилку уже провели", "expected_block": "intro_primary"}
+{"query": "5 день смены, средний отряд, ожидаем входа в столовую", "expected_block": "mixer"}
+{"query": "середина смены, средний отряд, девочки и мальчики сторонятся друг друга", "expected_block": "calm"}
+{"query": "2 день смены, утренний блок игротеки, в начале блока", "expected_block": "tactile"}
+{"query": "2 день смены, утренний блок игротеки, в конце блока", "expected_block": "team"}
+{"query": "последняя неделя смены, младшим надоели все игры", "expected_block": "mixer"}
+{"query": "последняя неделя смены, старший отряд, дождь, сидим в отрядке", "expected_block": "mixer_focus"}
+{"query": "3 день, капитана уже выбрали, тактилку напарник провёл", "expected_block": "team"}
+{"query": "день заезда, старший отряд, напарник провёл тактилку", "expected_block": "intro_primary"}
+{"query": "задержали мероприятие, стоим возле актового зала", "expected_block": "mixer"}
+{"query": "дети в отряде разделились на два лагеря, конфликтуют", "expected_block": "team"}
+{"query": "старший отряд, 5 день, много выпендриваются", "expected_block": "team"}
+{"query": "перед мероприятием, половина вожатых готовит сценку, стоим на улице со всеми отрядами", "expected_block": "mixer"}
+{"query": "средний отряд, середина смены, дети подрались днём", "expected_block": "team"}
+{"query": "дети заехали, только поели, надо познакомиться", "expected_block": "tactile"}
+{"query": "есть 30 минут, старшие дети, нужно снять эмоциональное напряжение", "expected_block": "calm"}
+{"query": "дети плохо себя ведут и не знают имена друг друга", "expected_block": "intro_primary"}
+{"query": "нужна игра на знакомство для младших в зале", "expected_block": "intro_primary"}
+{"query": "дети 10 лет, на улице, надо сплотить команду", "expected_block": "team"}
+{"query": "автобус, едем 2 часа, средний возраст", "expected_block": "bus"}
+{"query": "перед сном, нужно успокоить, 7-8 лет", "expected_block": "calm"}
+{"query": "ждём у столовой, надо занять на 5 минут", "expected_block": "mixer"}
+{"query": "игротека, младший отряд, нужна тактилка", "expected_block": "tactile"}
+{"query": "выявить лидера в отряде, средний возраст", "expected_block": "leader"}
+{"query": "нужно закрепить имена, второй день", "expected_block": "intro_fix"}
+{"query": "хотим узнать друг друга лучше, интересы, факты", "expected_block": "intro_deep"}
+{"query": "разогреть детей, скучают после обеда", "expected_block": "energizer"}
+{"query": "игры с залом, перед концертом", "expected_block": "hall"}
+{"query": "розыгрыш для старших, последняя неделя", "expected_block": "prank"}
+{"query": "миксер на внимательность, ждём автобус", "expected_block": "mixer_focus"}
+{"query": "командообразование, 4 день, средний отряд", "expected_block": "team"}
+{"query": "сплотить команду после конфликта", "expected_block": "team"}
+{"query": "обнимашки и тактильный контакт, первый день", "expected_block": "tactile"}
+{"query": "отбой через 20 минут, нужно успокоить", "expected_block": "calm"}
+{"query": "техпауза, ждём начала мероприятия", "expected_block": "mixer"}
+{"query": "доверие в команде, взаимопомощь", "expected_block": "team"}
+{"query": "новый отряд, не знают друг друга", "expected_block": "tactile"}
+{"query": "игра на реакцию, средние, в зале", "expected_block": "mixer_focus"}
+{"query": "концентрация внимания, собрать детей", "expected_block": "mixer_focus"}
